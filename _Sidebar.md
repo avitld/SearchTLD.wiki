@@ -1,4 +1,4 @@
 ### Getting Started
->  Installing SearchTLD <br/>
->  Updating SearchTLD <br/>
->  Setting up SearchTLD with Tor <br/>
+>  [Installing SearchTLD](https://github.com/avitld/SearchTLD/wiki/Installing-SearchTLD) <br/>
+>  [Updating SearchTLD](https://github.com/avitld/SearchTLD/wiki/Updating-SearchTLD) <br/>
+>  [Setting up SearchTLD with Tor](https://github.com/avitld/SearchTLD/wiki/Setting-up-SearchTLD-with-Tor) <br/>
