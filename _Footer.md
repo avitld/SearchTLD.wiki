@@ -1,3 +1,5 @@
 
 ***
-| [Official Website](https://searchtld.com) | [Support the developer](https://liberapay.com/avityred/donate) |
+<div align="center" >
+  <a href="https://searchtld.com/">Official Website</a> | <a href="https://liberapay.com/avityred/donate">Support the developer</a>
+</div>
