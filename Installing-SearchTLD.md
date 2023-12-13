@@ -38,7 +38,9 @@ Run
 ```
 docker-compose up -d
 ```
-To start the container in the background. This may require root permissions.
+to start the container in the background, this may require root permissions.
+Now, SearchTLD should be running on port 8080, using nginx or apache you can attach a domain.
+
 To see how to update files such as the config and opensearch descriptor in docker look at the guide: [Updating SearchTLD Config Files](https://github.com/avitld/SearchTLD/wiki/Updating-SearchTLD-Files) 
 
 ## Manually installing
