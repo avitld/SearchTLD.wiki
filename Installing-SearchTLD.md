@@ -43,6 +43,26 @@ Now, SearchTLD should be running on port 8080, using nginx or apache you can att
 
 To see how to update files such as the config and opensearch descriptor in docker look at the guide: [Updating SearchTLD Config Files](https://github.com/avitld/SearchTLD/wiki/Updating-SearchTLD-Files) 
 
+### NGINX With Docker
+The docker container runs on port 8080, but most people would want to link a domain like search.example.org with it.
+This is the NGINX configuration you will need for this:
+```
+server {
+    listen 80;
+    listen [::]80;
+
+    server_name search.example.org;
+
+    location / {
+        proxy_pass http://localhost:8080;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+```
+
 ## Manually installing
 
 ### Prerequisites
@@ -80,6 +100,8 @@ systemctl start php-fpm
 Then copy over the ``sampleconfig`` from ``SearchTLD/setup``
 If you are using a Debian based distro use the Debian config,
 The Fedora config works on every other distro as well.
+
+-- As of 13/12/2023 this is not working anymore as ``/setup`` doesn't exist. Wiki will be updated soon.
 
 Debian:
 ```
